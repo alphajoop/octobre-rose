@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Octobre Rose — Sensibilisation</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="./images/favicon.ico" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container" role="main" aria-labelledby="page-title">
+      <header>
+        <div class="brand">
+          <div class="logo" aria-hidden="true">
+            <img src="./images/logo.png" alt="Octobre Rose Logo" />
+          </div>
+          <div>
+            <h1 id="page-title">Octobre Rose — Sensibilisation</h1>
+            <p>Ensemble contre le cancer du sein</p>
+          </div>
+        </div>
+
+        <nav aria-label="navigation principale">
+          <button
+            class="btn secondary"
+            onclick="document.getElementById('info').scrollIntoView({behavior:'smooth'})"
+          >
+            En savoir
+          </button>
+          <button
+            class="btn"
+            onclick="document.getElementById('donate').scrollIntoView({behavior:'smooth'})"
+          >
+            Faire un don
+          </button>
+        </nav>
+      </header>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-left">
+          <span class="pill" aria-hidden="true">#OctobreRose</span>
+          <h2 id="hero-title">Prévention — Dépistage — Solidarité</h2>
+          <p>
+            Le dépistage précoce sauve des vies. Informez-vous, soutenez, et
+            partagez : ensemble, nous pouvons faire la différence.
+          </p>
+
+          <div class="hero-cta" aria-hidden="false">
+            <button class="btn" onclick="openModal()">S'informer</button>
+            <button
+              class="btn secondary"
+              onclick="document.getElementById('events').scrollIntoView({behavior:'smooth'})"
+            >
+              Événements
+            </button>
+          </div>
+
+          <!-- Modal -->
+          <div id="infoModal" class="modal">
+            <div class="modal-content">
+              <button class="modal-close" onclick="closeModal()">
+                &times;
+              </button>
+              <h3>Merci pour votre engagement 🌸</h3>
+              <p>
+                Votre intérêt pour la sensibilisation au cancer du sein est
+                précieux. Ensemble, nous pouvons faire la différence en
+                partageant l'information et en encourageant le dépistage
+                précoce.
+              </p>
+              <p>
+                <strong>Ressources disponibles :</strong><br />
+                - Guides de prévention<br />
+                - Centres de dépistage<br />
+                - Groupes de soutien<br />
+                - Événements locaux
+              </p>
+              <button class="btn" onclick="closeModal()">Fermer</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card" aria-labelledby="card-title">
+          <h3 id="card-title">Statistique clé</h3>
+          <div class="stat" aria-live="polite">Dépistage régulier</div>
+          <p class="small">
+            Les chances de guérison augmentent significativement avec un
+            dépistage précoce.
+          </p>
+          <hr
+            style="
+              margin: 12px 0;
+              border: none;
+              border-top: 1px dashed rgba(15, 23, 36, 0.04);
+            "
+          />
+          <p class="small">
+            <strong>Besoin d'aide ?</strong><br />Appelez votre centre de santé
+            local ou contactez notre ligne d'écoute.
+          </p>
+        </aside>
+      </section>
+
+      <section id="info" class="grid" aria-label="informations">
+        <article class="info" aria-labelledby="t1">
+          <h4 id="t1">Comment réaliser une auto-examination</h4>
+          <p>
+            Inspectez votre poitrine une fois par mois après la ménopause ou
+            après vos règles : recherchez bosses, creux, changements de peau,
+            écoulement anormal. En cas de doute, consultez.
+          </p>
+        </article>
+
+        <article class="info" aria-labelledby="t2">
+          <h4 id="t2">Signes à surveiller</h4>
+          <p>
+            Une masse persistante, une modification de la taille ou de la forme,
+            un retrait du mamelon, ou des rougeurs : parlez-en à un
+            professionnel de santé.
+          </p>
+        </article>
+
+        <article class="info" aria-labelledby="t3">
+          <h4 id="t3">Où se faire dépister</h4>
+          <p>
+            Les centres de santé, cliniques partenaires et campagnes mobiles
+            proposent des mammographies et consultations. Renseignez-vous
+            localement sur les campagnes gratuites en octobre.
+          </p>
+        </article>
+      </section>
+
+      <section id="events" style="padding: 0 34px 6px">
+        <div
+          style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center"
+        >
+          <h3 style="margin: 0">Événements & actions</h3>
+          <p style="margin: 0; color: var(--muted)">
+            Marche, stands d'information, dépistages mobiles — rejoignez une
+            action près de chez vous.
+          </p>
+        </div>
+
+        <div class="events-grid">
+          <div class="info">
+            <h4>Marche solidaire</h4>
+            <p class="small">
+              Date : 12 octobre — Rendez-vous au parc central à 8h.
+            </p>
+          </div>
+          <div class="info">
+            <h4>Dépistage mobile</h4>
+            <p class="small">
+              Date : 18–19 octobre — Clinique mobile, Place du marché.
+            </p>
+          </div>
+          <div class="info">
+            <h4>Atelier</h4>
+            <p class="small">
+              Atelier bien-être pour patientes et familles — Inscription
+              obligatoire.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="cta-row">
+        <div>
+          <h3 style="margin: 0 0 6px 0">Agissez aujourd'hui</h3>
+          <p style="margin: 0; color: var(--muted)">
+            Votre soutien — petits gestes, grands impacts. Partagez cette page
+            et parlez-en autour de vous.
+          </p>
+        </div>
+      </div>
+
+      <footer>
+        <div>© <strong>Octobre Rose</strong> — Sensibilisation</div>
+        <div class="social-links">
+          <span class="small">Suivez-nous</span>
+          <a href="#" aria-label="Facebook" title="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="#" aria-label="Twitter" title="Twitter">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="#" aria-label="Instagram" title="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </footer>
+    </div>
+
+    <!-- script -->
+    <script src="./script.js"></script>
+  </body>
+</html>
