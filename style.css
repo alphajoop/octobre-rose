@@ -366,12 +366,13 @@ footer {
   /* Ajustement des papillons décoratifs */
   body::before,
   body::after {
-    background-size: 50px, 40px, 45px, 30px, 50px;
-    background-position: -10% 10%, 110% 20%, 10% 80%, 90% 85%, 50% 95%;
+    background-size: 600px, 40px, 35px, 30px, 35px, 40px, 35px, 30px, 35px;
+    background-position: center center, -10% 15%, 110% 20%, 10% 80%, 90% 85%,
+      50% 95%, 110% 80%, -10% 90%, 50% 10%;
   }
 
   body::after {
-    background-size: 40px, 30px, 35px, 25px, 45px;
+    background-size: 500px, 30px, 25px, 20px, 25px, 30px, 25px, 20px, 25px;
   }
 }
 
